@@ -1,4 +1,10 @@
-# odin-recipes
-Basic Recipe Website which consist of a main index page which will have links to a few recipes. 
+# Recipe website
+A basic Recipe website built using HTML. It features a main index page that links to individual recipe pages. Each Recipe page includes a photo of the finished dish, a list of ingredients and the step-by-step recipe instructions.
 
-Skills Used - HTML
+## Recipes Included
+1. Classic Lasagna
+2. Garlic Knots
+3. Classic Caesar Salad
+
+## Skills Used 
+**HTML** - Structuring multi-page content, links, images, and ordered/unordered lists 
