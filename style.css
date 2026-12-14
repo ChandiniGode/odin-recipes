@@ -7,24 +7,40 @@
 body {
     background-color: antiquewhite;
     width: auto;
-    height: 600px;
     margin: 32px auto;
     padding: 32px;
-    text-align: center;
+    font-size: 16px;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 h1 {
-    font-size: 48px;
+    font-size: 36px;
     margin-bottom: 32px;
     color: brown;
 }
 
-body ul {
+.center ul {
     list-style: none;
 }
 
 ul li {
-    font-size: 24px;
+    font-size: 16px;
     padding: 4px;
+}
+
+.margin-bottom {
+    margin-bottom: 16px;
+}
+
+h2 {
+    padding-bottom: 8px;
+}
+
+.center {
+        text-align: center;
+}
+
+.home {
+    padding: 0 16px 16px;
+    font-size: 24px;
 }
