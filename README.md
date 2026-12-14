@@ -11,11 +11,13 @@ A basic Recipe website built using HTML and CSS (basics). It features a main ind
 **CSS** - Box Model layout
 
 ## Project Structure
+```text
 ├── images/
 ├── recipes/
     ├── lasagna.html
     ├── garlic_knots.html
     ├── caesar_salad.html
-├── index.html
+├── index.html 
 ├── styles.css
 └── README.md
+```
